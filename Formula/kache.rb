@@ -4,23 +4,23 @@ class Kache < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/kunobi-ninja/kache/releases/download/v2.5.0/kache-aarch64-apple-darwin.tar.gz"
-      sha256 "7dd1919c113afeb84a09aeb79de14f79b6ed60139da304872d2857a3fd92ed97"
+      url "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-aarch64-apple-darwin.tar.gz"
+      sha256 "012c57eb31c29f6ee29d575bf70a8fd5b27dce86a0c89447a40619b1c517a809"
     end
     on_intel do
-      url "https://github.com/kunobi-ninja/kache/releases/download/v2.5.0/kache-x86_64-apple-darwin.tar.gz"
-      sha256 "fbb1111b16fab93fd841717b0d0dbd0bdcab0f6bb3944edba613f51a81e0a928"
+      url "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-x86_64-apple-darwin.tar.gz"
+      sha256 "dcf87ab0ccaeba1402cac9b371c221ee507ec4e0eaab9399c42453a178fb8c8b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kunobi-ninja/kache/releases/download/v2.5.0/kache-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c785a59884b10ce3d5f0468f697456effc70e2657bcad615933ddcbf508c65c0"
+      url "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "183f6c69006fe37741bd0c2deb56747815349f7760695262dbca71b1bb83de93"
     end
     on_intel do
-      url "https://github.com/kunobi-ninja/kache/releases/download/v2.5.0/kache-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "483ddab1e0453cdf2c28285383e4ca16551fcd58ac6faed88c112edc44d3dca3"
+      url "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "af8c4f205bde66cf650efd35d9d912f9d631e3a19cbe410850600186cb9d00f1"
     end
   end
 
