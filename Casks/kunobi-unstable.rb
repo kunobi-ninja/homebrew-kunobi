@@ -1,6 +1,6 @@
 cask "kunobi-unstable" do
-  version "2.0.0-rc.23"
-  sha256 "c26086b9bfbb7b706876219f57c88993b0390b627308ae03e9c4433139c21483"
+  version "2.0.0-rc.24"
+  sha256 "def971ccae078579cd08c4f37293b1274a3fc2563ef4edb89f1d5000423c4372"
 
   url "https://r2.kunobi.ninja/v#{version}/Kunobi_#{version}_darwin_aarch64.dmg?utm_source=brew"
   name "Kunobi (Unstable)"
